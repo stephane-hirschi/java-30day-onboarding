@@ -1,0 +1,1 @@
+package app; public class Box<T>{ private final T val; public Box(T v){this.val=v;} public T get(){return val;} }

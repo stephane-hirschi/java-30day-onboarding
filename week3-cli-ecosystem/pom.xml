@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>dev.onboarding</groupId>
+    <artifactId>java-30day-onboarding</artifactId>
+    <version>0.1.0</version>
+    <relativePath>..</relativePath>
+  </parent>
+  <artifactId>week3-cli-ecosystem</artifactId>
+  <packaging>pom</packaging>
+  <modules>
+    <module>day15-maven</module>
+    <module>day16-junit</module>
+    <module>day17-mockito</module>
+    <module>day18-logging</module>
+    <module>day19-picocli</module>
+    <module>day20-http-json</module>
+    <module>day21-weather-cli</module>
+  </modules>
+</project>

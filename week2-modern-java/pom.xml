@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>dev.onboarding</groupId>
+    <artifactId>java-30day-onboarding</artifactId>
+    <version>0.1.0</version>
+    <relativePath>..</relativePath>
+  </parent>
+  <artifactId>week2-modern-java</artifactId>
+  <packaging>pom</packaging>
+  <modules>
+    <module>day8-generics</module>
+    <module>day9-lambdas</module>
+    <module>day10-streams-basic</module>
+    <module>day11-streams-advanced</module>
+    <module>day12-records-patterns</module>
+    <module>day13-concurrency</module>
+    <module>day14-virtual-threads</module>
+  </modules>
+</project>
